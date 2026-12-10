@@ -1,10 +1,390 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-11-07T17:54:23.066Z",
+  "generated_at": "2026-12-10T03:49:44.635Z",
   "source_url": "https://ij.org/the-ij-database-of-alpr-abuse/",
   "source_name": "Institute for Justice - IJ Database of ALPR Abuse",
-  "count": 301,
+  "count": 328,
   "incidents": [
+    {
+      "id": "florida-indialantic-264303",
+      "ij_source_id": "264303",
+      "title": "Indialantic, FL - Dec. 2026",
+      "location": {
+        "city": "Indialantic",
+        "state": "florida",
+        "state_name": "Florida"
+      },
+      "date": {
+        "text": "December 2026",
+        "iso": "2026-12-04"
+      },
+      "classification": "stalking",
+      "classification_raw": "Stalking",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Indialantic officer Justin Booth was arrested after allegedly running Flock searches for the plates of a woman he was in a relationship with dozens of times.",
+      "source_url": "https://www.wesh.com/article/indialantic-officer-accused-of-misusing-flock-cameras/74606758",
+      "outcomes": [
+        "arrested"
+      ],
+      "outcome_matches": [
+        "arrested"
+      ],
+      "content_hash": "sha256:d3e0f341fed0c44221a20060b61695e13d3da5beb833be2390bf09dd7570868c",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "ohio-montgomery-county-264305",
+      "ij_source_id": "264305",
+      "title": "Montgomery County, OH - December 2026",
+      "location": {
+        "city": "Montgomery County",
+        "state": "ohio",
+        "state_name": "Ohio"
+      },
+      "date": {
+        "text": "December 2026",
+        "iso": "2026-12-04"
+      },
+      "classification": "non_law_enforcement_use",
+      "classification_raw": "Non Law-Enforcement Use",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Montgomery County deputy Brad Daughterty lost 10 days of vacation after using Flock to run the plate of a car driven by his foster daughter.",
+      "source_url": "https://www.whio.com/news/local/sheriffs-office-says-former-2-current-employees-misused-flock-cameras-over-1k-times/LNK6OJER6JBIXIOLEQ75S2FVQI/",
+      "outcomes": [
+        "no_action_reported"
+      ],
+      "outcome_matches": [],
+      "content_hash": "sha256:ce41d032cbda4131864d9f6a4e3c3d3db2094a421ba711942f0197b20d3d533c",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "ohio-montgomery-county-264306",
+      "ij_source_id": "264306",
+      "title": "Montgomery County, OH - December 2026",
+      "location": {
+        "city": "Montgomery County",
+        "state": "ohio",
+        "state_name": "Ohio"
+      },
+      "date": {
+        "text": "December 2026",
+        "iso": "2026-12-04"
+      },
+      "classification": "stalking",
+      "classification_raw": "Stalking",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Montgomery County deputy Shawnda Hayes was demoted after using Flock to search for her ex-boyfriend and the person she thought he was cheating with more than 500 times.",
+      "source_url": "https://www.whio.com/news/local/sheriffs-office-says-former-2-current-employees-misused-flock-cameras-over-1k-times/LNK6OJER6JBIXIOLEQ75S2FVQI/",
+      "outcomes": [
+        "demoted"
+      ],
+      "outcome_matches": [
+        "demoted"
+      ],
+      "content_hash": "sha256:7c7e6730b3e4cfcb5fcf38345a536754ea48b30736158b065dcada09832d0537",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "illinois-anna-264357",
+      "ij_source_id": "264357",
+      "title": "Anna, IL - December 2026",
+      "location": {
+        "city": "Anna",
+        "state": "illinois",
+        "state_name": "Illinois"
+      },
+      "date": {
+        "text": "December 2026",
+        "iso": "2026-12-03"
+      },
+      "classification": "stalking",
+      "classification_raw": "Stalking",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Anna police officer Raymond Groves was charged with stalking and other crimes related to his alleged misuse of the Flock system.",
+      "source_url": "https://www.wpsdlocal6.com/news/anna-officer-arrested-on-misconduct-stalking-charges/article_4cfc6fb0-2830-4de5-bbae-d72c9f60a53e.html",
+      "outcomes": [
+        "charged"
+      ],
+      "outcome_matches": [
+        "charged"
+      ],
+      "content_hash": "sha256:c07d6e33b35088698489046e995d8f78b2ad6573a123a3050ba08d339e23c680",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "south-carolina-horry-county-264390",
+      "ij_source_id": "264390",
+      "title": "Horry County, SC - Dec 2026",
+      "location": {
+        "city": "Horry County",
+        "state": "south-carolina",
+        "state_name": "South Carolina"
+      },
+      "date": {
+        "text": "December 2026",
+        "iso": "2026-12-01"
+      },
+      "classification": "non_law_enforcement_use",
+      "classification_raw": "Non Law-Enforcement Use",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Horry County police sergeant Nicole Gasque was fired and referred to state agencies for investigation after unspecified misuse of the Flock system.",
+      "source_url": "https://wpde.com/news/local/horry-co-police-sergeant-no-longer-employed-after-flock-camera-policy-violation",
+      "outcomes": [
+        "fired"
+      ],
+      "outcome_matches": [
+        "fired"
+      ],
+      "content_hash": "sha256:638f7ba9f8a7910c992f544d2dde01f52c12561988a4d3513461e1a13f4d447c",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "louisiana-iberville-264310",
+      "ij_source_id": "264310",
+      "title": "Iberville, LA - December 2026",
+      "location": {
+        "city": "Iberville",
+        "state": "louisiana",
+        "state_name": "Louisiana"
+      },
+      "date": {
+        "text": "December 2026",
+        "iso": "2026-12-01"
+      },
+      "classification": "non_law_enforcement_use",
+      "classification_raw": "Non Law-Enforcement Use",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Iberville deputy Trevor Alleman resigned after allegedly using the Flock system for personal reasons.",
+      "source_url": "https://www.ksla.com/2026/11/30/iberville-deputy-resigns-over-alleged-flock-camera-misuse/",
+      "outcomes": [
+        "resigned"
+      ],
+      "outcome_matches": [
+        "resigned"
+      ],
+      "content_hash": "sha256:f847ba1433bf2eaabc30efbf24966ab788a5f352b4b4b01969903b771bea4c07",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "michigan-detroit-264311",
+      "ij_source_id": "264311",
+      "title": "Detroit, MI - Nov. 2026",
+      "location": {
+        "city": "Detroit",
+        "state": "michigan",
+        "state_name": "Michigan"
+      },
+      "date": {
+        "text": "November 2026",
+        "iso": "2026-11-25"
+      },
+      "classification": "error",
+      "classification_raw": "Error",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Detroit driver Joie Davis was pulled over at gunpoint multiple times in a week after replacing her car that had previously been stolen. Because she kept her vanity plates, Flock license plate readers kept flagging the new car as stolen.",
+      "source_url": "https://www.clickondetroit.com/news/local/2026/12/02/detroit-womans-personalized-plate-triggers-repeated-traffic-stops-gunpoint-encounters/",
+      "outcomes": [
+        "no_action_reported"
+      ],
+      "outcome_matches": [],
+      "content_hash": "sha256:ceab9f7c09c31121eb2355791a3c34a05bf8a856873faeb9e6109db58d34c7c9",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "arkansas-north-little-rock-264025",
+      "ij_source_id": "264025",
+      "title": "North Little Rock, AR - November 2026",
+      "location": {
+        "city": "North Little Rock",
+        "state": "arkansas",
+        "state_name": "Arkansas"
+      },
+      "date": {
+        "text": "November 2026",
+        "iso": "2026-11-24"
+      },
+      "classification": "stalking",
+      "classification_raw": "Stalking",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "North Little Rock officer Jhailan Rathey was fired for using Flock to search for his current and ex-girlfriends.",
+      "source_url": "https://www.arkansasonline.com/news/2026/nov/24/north-little-rock-sergeant-used-flock-to-search/",
+      "outcomes": [
+        "fired"
+      ],
+      "outcome_matches": [
+        "fired"
+      ],
+      "content_hash": "sha256:35c7afa24eb5ff0328edd25b049b078e9b523a0f072d274e59ef89aa596d1088",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "north-carolina-lumberton-263866",
+      "ij_source_id": "263866",
+      "title": "Lumberton, NC - November 2026",
+      "location": {
+        "city": "Lumberton",
+        "state": "north-carolina",
+        "state_name": "North Carolina"
+      },
+      "date": {
+        "text": "November 2026",
+        "iso": "2026-11-19"
+      },
+      "classification": "non_law_enforcement_use",
+      "classification_raw": "Non Law-Enforcement Use",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Lumberton officer Joshua Oxendine was criminally charged for allegedly misusing the Flock system.",
+      "source_url": "https://wpde.com/news/local/lumberton-police-officer-charged-with-improper-use-of-flock-license-plate-reader-system",
+      "outcomes": [
+        "charged"
+      ],
+      "outcome_matches": [
+        "charged"
+      ],
+      "content_hash": "sha256:1200943fcafd8cab1942c90c842f00cfb8fbe62be00ecebe1f9d45a58cf2ab15",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "georgia-norcross-263782",
+      "ij_source_id": "263782",
+      "title": "Norcorss, GA - November 2026",
+      "location": {
+        "city": "Norcross",
+        "state": "georgia",
+        "state_name": "Georgia"
+      },
+      "date": {
+        "text": "November 2026",
+        "iso": "2026-11-18"
+      },
+      "classification": "non_law_enforcement_use",
+      "classification_raw": "Non Law-Enforcement Use",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Former Norcross officer Tyler Reiss was arrested for unspecified misuse of the Flock system.",
+      "source_url": "https://www.wsbradio.com/news/local/second-former-norcross-police-officer-arrested-alleged-misuse-flock-cameras/IYS6XHD5CJBBZKT4XQH5L32OVA/",
+      "outcomes": [
+        "arrested"
+      ],
+      "outcome_matches": [
+        "arrested"
+      ],
+      "content_hash": "sha256:413dc8a0256bb9a7c974c6d56410d011c3ffa345143b64bfa2c0a320f65d78f8",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "georgia-forest-park-263784",
+      "ij_source_id": "263784",
+      "title": "Forest Park, GA - November 2026",
+      "location": {
+        "city": "Forest Park",
+        "state": "georgia",
+        "state_name": "Georgia"
+      },
+      "date": {
+        "text": "November 2026",
+        "iso": "2026-11-16"
+      },
+      "classification": "non_law_enforcement_use",
+      "classification_raw": "Non Law-Enforcement Use",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Former Forest Park officer Michael Braswell was arrested for allegedly using the Flock system for non-law enforcement purposes multiple times.",
+      "source_url": "https://www.wabe.org/two-metro-atlanta-officers-arrested-due-to-improper-license-plate-reader-system-use/",
+      "outcomes": [
+        "arrested"
+      ],
+      "outcome_matches": [
+        "arrested"
+      ],
+      "content_hash": "sha256:405ee05447f608c82fe2d4fd15d00e921b8d425d2816b6d9b894dfafa8b3109a",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "georgia-norcross-263783",
+      "ij_source_id": "263783",
+      "title": "Norcross, GA - November 2026",
+      "location": {
+        "city": "Norcross",
+        "state": "georgia",
+        "state_name": "Georgia"
+      },
+      "date": {
+        "text": "November 2026",
+        "iso": "2026-11-12"
+      },
+      "classification": "non_law_enforcement_use",
+      "classification_raw": "Non Law-Enforcement Use",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Former Norcross officer Vincent Cardwell was arrested for unspecified misuse of the Flock system.",
+      "source_url": "https://www.wsbradio.com/news/local/second-former-norcross-police-officer-arrested-alleged-misuse-flock-cameras/IYS6XHD5CJBBZKT4XQH5L32OVA/",
+      "outcomes": [
+        "arrested"
+      ],
+      "outcome_matches": [
+        "arrested"
+      ],
+      "content_hash": "sha256:290e3a35918325c9d9195f914074a2674f5e0bdafb946021addec90c7532d4db",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
     {
       "id": "florida-indian-river-county-263433",
       "ij_source_id": "263433",
@@ -168,38 +548,6 @@
       "verified": false
     },
     {
-      "id": "georgia-fulton-county-263089",
-      "ij_source_id": "263089",
-      "title": "Fulton County, GA - October 2026",
-      "location": {
-        "city": "Fulton County",
-        "state": "georgia",
-        "state_name": "Georgia"
-      },
-      "date": {
-        "text": "October 2026",
-        "iso": "2026-10-21"
-      },
-      "classification": "other_misuse",
-      "classification_raw": "Other Misuse",
-      "manufacturer": "flock",
-      "manufacturer_name": "Flock",
-      "is_flock": true,
-      "description": "A Fulton County Police Department employee was able to continue accessing the Flock system after resigning, in part because of Flock’s lax security policies. The employee’s actions are being investigated by the Georgia Bureau of Investigation.",
-      "source_url": "https://www.washingtonpost.com/technology/2026/10/21/their-police-jobs-ended-they-kept-using-flocks-vast-surveillance-network/",
-      "outcomes": [
-        "under_investigation"
-      ],
-      "outcome_matches": [
-        "being investigated"
-      ],
-      "content_hash": "sha256:afd807a93aa2f2256a8c7e07fd482a987a14ff149b1a8252d736d5e123f4aa5c",
-      "first_seen_at": "2026-10-22T17:54:29.317Z",
-      "last_seen_at": "2026-10-22T17:54:29.317Z",
-      "status": "active",
-      "verified": false
-    },
-    {
       "id": "illinois-waukegan-263097",
       "ij_source_id": "263097",
       "title": "Waukegan, IL - October 2026",
@@ -232,13 +580,45 @@
       "verified": false
     },
     {
-      "id": "texas-brenham-262935",
-      "ij_source_id": "262935",
-      "title": "Brenham, TX - October 2026",
+      "id": "georgia-fulton-county-263089",
+      "ij_source_id": "263089",
+      "title": "Fulton County, GA - October 2026",
       "location": {
-        "city": "Brenham",
-        "state": "texas",
-        "state_name": "Texas"
+        "city": "Fulton County",
+        "state": "georgia",
+        "state_name": "Georgia"
+      },
+      "date": {
+        "text": "October 2026",
+        "iso": "2026-10-21"
+      },
+      "classification": "other_misuse",
+      "classification_raw": "Other Misuse",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "A Fulton County Police Department employee was able to continue accessing the Flock system after resigning, in part because of Flock’s lax security policies. The employee’s actions are being investigated by the Georgia Bureau of Investigation.",
+      "source_url": "https://www.washingtonpost.com/technology/2026/10/21/their-police-jobs-ended-they-kept-using-flocks-vast-surveillance-network/",
+      "outcomes": [
+        "under_investigation"
+      ],
+      "outcome_matches": [
+        "being investigated"
+      ],
+      "content_hash": "sha256:afd807a93aa2f2256a8c7e07fd482a987a14ff149b1a8252d736d5e123f4aa5c",
+      "first_seen_at": "2026-10-22T17:54:29.317Z",
+      "last_seen_at": "2026-10-22T17:54:29.317Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "illinois-warrenville-262982",
+      "ij_source_id": "262982",
+      "title": "Warrenville, IL - October 2026",
+      "location": {
+        "city": "Warrenville",
+        "state": "illinois",
+        "state_name": "Illinois"
       },
       "date": {
         "text": "October 2026",
@@ -246,18 +626,16 @@
       },
       "classification": "non_law_enforcement_use",
       "classification_raw": "Non Law-Enforcement Use",
-      "manufacturer": "vigilant",
-      "manufacturer_name": "Vigilant",
-      "is_flock": false,
-      "description": "Brenham officer Gabriel Duran was fired and put under criminal investigation for allegedly misusing the license plate reader system.",
-      "source_url": "https://www.kbtx.com/2026/10/16/brenham-officer-fired-over-license-plate-reader-misuse/",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "An unnamed Warrenville officer was put under criminal investigation for alleged misuse of the Flock system. At the time the investigation was announced, the officer was already on leave for another unrelated issue.",
+      "source_url": "https://wheatonsentinel.com/articles/warrenville-officer-investigated-for-unauthorized-flock-camera-use-mvc7ycvc",
       "outcomes": [
-        "fired"
+        "no_action_reported"
       ],
-      "outcome_matches": [
-        "fired"
-      ],
-      "content_hash": "sha256:97d27b7962875f7095c845200a0f432b8e17ce5fa61591ed6e3e0dd2a322954d",
+      "outcome_matches": [],
+      "content_hash": "sha256:f0300e100106b934a9dd15e906aec0efbf198fc99b7cc4ac8f04119402140694",
       "first_seen_at": "2026-10-22T17:54:29.317Z",
       "last_seen_at": "2026-10-22T17:54:29.317Z",
       "status": "active",
@@ -298,13 +676,13 @@
       "verified": false
     },
     {
-      "id": "illinois-warrenville-262982",
-      "ij_source_id": "262982",
-      "title": "Warrenville, IL - October 2026",
+      "id": "texas-brenham-262935",
+      "ij_source_id": "262935",
+      "title": "Brenham, TX - October 2026",
       "location": {
-        "city": "Warrenville",
-        "state": "illinois",
-        "state_name": "Illinois"
+        "city": "Brenham",
+        "state": "texas",
+        "state_name": "Texas"
       },
       "date": {
         "text": "October 2026",
@@ -312,16 +690,18 @@
       },
       "classification": "non_law_enforcement_use",
       "classification_raw": "Non Law-Enforcement Use",
-      "manufacturer": "flock",
-      "manufacturer_name": "Flock",
-      "is_flock": true,
-      "description": "An unnamed Warrenville officer was put under criminal investigation for alleged misuse of the Flock system. At the time the investigation was announced, the officer was already on leave for another unrelated issue.",
-      "source_url": "https://wheatonsentinel.com/articles/warrenville-officer-investigated-for-unauthorized-flock-camera-use-mvc7ycvc",
+      "manufacturer": "vigilant",
+      "manufacturer_name": "Vigilant",
+      "is_flock": false,
+      "description": "Brenham officer Gabriel Duran was fired and put under criminal investigation for allegedly misusing the license plate reader system.",
+      "source_url": "https://www.kbtx.com/2026/10/16/brenham-officer-fired-over-license-plate-reader-misuse/",
       "outcomes": [
-        "no_action_reported"
+        "fired"
       ],
-      "outcome_matches": [],
-      "content_hash": "sha256:f0300e100106b934a9dd15e906aec0efbf198fc99b7cc4ac8f04119402140694",
+      "outcome_matches": [
+        "fired"
+      ],
+      "content_hash": "sha256:97d27b7962875f7095c845200a0f432b8e17ce5fa61591ed6e3e0dd2a322954d",
       "first_seen_at": "2026-10-22T17:54:29.317Z",
       "last_seen_at": "2026-10-22T17:54:29.317Z",
       "status": "active",
@@ -394,8 +774,8 @@
       "verified": false
     },
     {
-      "id": "arkansas-little-rock-262868",
-      "ij_source_id": "262868",
+      "id": "arkansas-little-rock-262866",
+      "ij_source_id": "262866",
       "title": "Little Rock, AR - October 2026",
       "location": {
         "city": "Little Rock",
@@ -408,9 +788,9 @@
       },
       "classification": "non_law_enforcement_use",
       "classification_raw": "Non Law-Enforcement Use",
-      "manufacturer": "flock",
-      "manufacturer_name": "Flock",
-      "is_flock": true,
+      "manufacturer": "",
+      "manufacturer_name": "",
+      "is_flock": false,
       "description": "One of three unnamed Little Rock officers suspended with pay for unspecified misuse of the Flock system.",
       "source_url": "https://www.arkansasonline.com/news/2026/oct/13/little-rock-police-suspends-three-officers-with/",
       "outcomes": [
@@ -458,8 +838,8 @@
       "verified": false
     },
     {
-      "id": "arkansas-little-rock-262866",
-      "ij_source_id": "262866",
+      "id": "arkansas-little-rock-262868",
+      "ij_source_id": "262868",
       "title": "Little Rock, AR - October 2026",
       "location": {
         "city": "Little Rock",
@@ -472,9 +852,9 @@
       },
       "classification": "non_law_enforcement_use",
       "classification_raw": "Non Law-Enforcement Use",
-      "manufacturer": "",
-      "manufacturer_name": "",
-      "is_flock": false,
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
       "description": "One of three unnamed Little Rock officers suspended with pay for unspecified misuse of the Flock system.",
       "source_url": "https://www.arkansasonline.com/news/2026/oct/13/little-rock-police-suspends-three-officers-with/",
       "outcomes": [
@@ -720,6 +1100,38 @@
       "verified": false
     },
     {
+      "id": "new-york-cheektowaga-262412",
+      "ij_source_id": "262412",
+      "title": "Cheektowaga, NY - September 2026",
+      "location": {
+        "city": "Cheektowaga",
+        "state": "new-york",
+        "state_name": "New York"
+      },
+      "date": {
+        "text": "September 2026",
+        "iso": "2026-09-30"
+      },
+      "classification": "non_law_enforcement_use",
+      "classification_raw": "Non Law-Enforcement Use",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Cheektowaga dispatcher Anthony Filipski was suspended for allegedly using Flock cameras to track a fellow employee without their knowledge.",
+      "source_url": "https://www.wkbw.com/news/i-team/cheektowaga-police-officer-dispatchers-accused-of-misusing-flock-cameras-to-track-fellow-employee",
+      "outcomes": [
+        "suspended"
+      ],
+      "outcome_matches": [
+        "suspended"
+      ],
+      "content_hash": "sha256:227248f3746694e070fd1f510119cfb74dd84dcf347cd73c75523788c417741a",
+      "first_seen_at": "2026-10-01T18:38:07.471Z",
+      "last_seen_at": "2026-10-01T18:38:07.471Z",
+      "status": "active",
+      "verified": false
+    },
+    {
       "id": "virginia-james-city-county-262382",
       "ij_source_id": "262382",
       "title": "James City County, VA - September 2026",
@@ -746,70 +1158,6 @@
         "charged"
       ],
       "content_hash": "sha256:5b862b2bc6c039c8c5bd0b90047c93f47cd0b9059a5a4f7d5017be3ffbcf8941",
-      "first_seen_at": "2026-10-01T18:38:07.471Z",
-      "last_seen_at": "2026-10-01T18:38:07.471Z",
-      "status": "active",
-      "verified": false
-    },
-    {
-      "id": "florida-pinellas-county-262381",
-      "ij_source_id": "262381",
-      "title": "Pinellas County, FL - September 2026",
-      "location": {
-        "city": "Pinellas County",
-        "state": "florida",
-        "state_name": "Florida"
-      },
-      "date": {
-        "text": "September 2026",
-        "iso": "2026-09-30"
-      },
-      "classification": "stalking",
-      "classification_raw": "Stalking",
-      "manufacturer": "flock",
-      "manufacturer_name": "Flock",
-      "is_flock": true,
-      "description": "Deputy Karl Gwynne was arrested for allegedly using the Flock system to search 300 times for a woman he was interested in dating. His abuse was discovered after reporters with TCPalm noticed unusual patterns in the department’s audit data.",
-      "source_url": "https://www.tampabay28.com/news/region-pinellas/pinellas-sheriff-acknowledges-gaps-in-flock-style-camera-oversight-after-deputys-arrest",
-      "outcomes": [
-        "arrested"
-      ],
-      "outcome_matches": [
-        "arrested"
-      ],
-      "content_hash": "sha256:632ccd5397ed9716a6f7d0c7632b3733a6a7b8efbb64ec8c255b4295e1f717ff",
-      "first_seen_at": "2026-10-01T18:38:07.471Z",
-      "last_seen_at": "2026-10-01T18:38:07.471Z",
-      "status": "active",
-      "verified": false
-    },
-    {
-      "id": "ohio-akron-262414",
-      "ij_source_id": "262414",
-      "title": "Akron, OH - September 2026",
-      "location": {
-        "city": "Akron",
-        "state": "ohio",
-        "state_name": "Ohio"
-      },
-      "date": {
-        "text": "September 2026",
-        "iso": "2026-09-30"
-      },
-      "classification": "non_law_enforcement_use",
-      "classification_raw": "Non Law-Enforcement Use",
-      "manufacturer": "flock",
-      "manufacturer_name": "Flock",
-      "is_flock": true,
-      "description": "Akron officer Davon Fields was able to continue searching the Flock network while on leave after fatally shooting a 15-year-old boy, and again while under suspension following sexual assault allegations. Fields has been fired and is under criminal investigation for the Flock searches.",
-      "source_url": "https://www.yahoo.com/news/us/articles/summit-county-sheriff-investigate-davon-182151823.html",
-      "outcomes": [
-        "fired"
-      ],
-      "outcome_matches": [
-        "fired"
-      ],
-      "content_hash": "sha256:5d826cf3827b7b7d05b50036a96af457e8be33af0be63d181bf4e7bb2f783c4a",
       "first_seen_at": "2026-10-01T18:38:07.471Z",
       "last_seen_at": "2026-10-01T18:38:07.471Z",
       "status": "active",
@@ -848,13 +1196,13 @@
       "verified": false
     },
     {
-      "id": "new-york-cheektowaga-262412",
-      "ij_source_id": "262412",
-      "title": "Cheektowaga, NY - September 2026",
+      "id": "ohio-akron-262414",
+      "ij_source_id": "262414",
+      "title": "Akron, OH - September 2026",
       "location": {
-        "city": "Cheektowaga",
-        "state": "new-york",
-        "state_name": "New York"
+        "city": "Akron",
+        "state": "ohio",
+        "state_name": "Ohio"
       },
       "date": {
         "text": "September 2026",
@@ -865,15 +1213,47 @@
       "manufacturer": "flock",
       "manufacturer_name": "Flock",
       "is_flock": true,
-      "description": "Cheektowaga dispatcher Anthony Filipski was suspended for allegedly using Flock cameras to track a fellow employee without their knowledge.",
-      "source_url": "https://www.wkbw.com/news/i-team/cheektowaga-police-officer-dispatchers-accused-of-misusing-flock-cameras-to-track-fellow-employee",
+      "description": "Akron officer Davon Fields was able to continue searching the Flock network while on leave after fatally shooting a 15-year-old boy, and again while under suspension following sexual assault allegations. Fields has been fired and is under criminal investigation for the Flock searches.",
+      "source_url": "https://www.yahoo.com/news/us/articles/summit-county-sheriff-investigate-davon-182151823.html",
       "outcomes": [
-        "suspended"
+        "fired"
       ],
       "outcome_matches": [
-        "suspended"
+        "fired"
       ],
-      "content_hash": "sha256:227248f3746694e070fd1f510119cfb74dd84dcf347cd73c75523788c417741a",
+      "content_hash": "sha256:5d826cf3827b7b7d05b50036a96af457e8be33af0be63d181bf4e7bb2f783c4a",
+      "first_seen_at": "2026-10-01T18:38:07.471Z",
+      "last_seen_at": "2026-10-01T18:38:07.471Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "florida-pinellas-county-262381",
+      "ij_source_id": "262381",
+      "title": "Pinellas County, FL - September 2026",
+      "location": {
+        "city": "Pinellas County",
+        "state": "florida",
+        "state_name": "Florida"
+      },
+      "date": {
+        "text": "September 2026",
+        "iso": "2026-09-30"
+      },
+      "classification": "stalking",
+      "classification_raw": "Stalking",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Deputy Karl Gwynne was arrested for allegedly using the Flock system to search 300 times for a woman he was interested in dating. His abuse was discovered after reporters with TCPalm noticed unusual patterns in the department’s audit data.",
+      "source_url": "https://www.tampabay28.com/news/region-pinellas/pinellas-sheriff-acknowledges-gaps-in-flock-style-camera-oversight-after-deputys-arrest",
+      "outcomes": [
+        "arrested"
+      ],
+      "outcome_matches": [
+        "arrested"
+      ],
+      "content_hash": "sha256:632ccd5397ed9716a6f7d0c7632b3733a6a7b8efbb64ec8c255b4295e1f717ff",
       "first_seen_at": "2026-10-01T18:38:07.471Z",
       "last_seen_at": "2026-10-01T18:38:07.471Z",
       "status": "active",
@@ -944,6 +1324,36 @@
       "verified": false
     },
     {
+      "id": "colorado-gunnison-264300",
+      "ij_source_id": "264300",
+      "title": "Gunnison, CO - Sep. 2026",
+      "location": {
+        "city": "Gunnison",
+        "state": "colorado",
+        "state_name": "Colorado"
+      },
+      "date": {
+        "text": "September 2026",
+        "iso": "2026-09-27"
+      },
+      "classification": "error",
+      "classification_raw": "Error",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Officer Chester Morris pulled an innocent mom and two teens out of their car at gunpoint after getting an erroneous Flock alert on their car, which had not been stolen.",
+      "source_url": "https://www.9news.com/article/news/local/police-pull-over-mom-and-two-teens-at-gunpoint-after-flock-alert-on-car-that-wasnt-stolen/73-5a6211c1-47cc-45ec-9ec8-29c51ba55620",
+      "outcomes": [
+        "no_action_reported"
+      ],
+      "outcome_matches": [],
+      "content_hash": "sha256:846d3f1435f9f36af42b0870b05eb22b00a89364df1f94a81b369d5335a64354",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
       "id": "kentucky-lexington-262305",
       "ij_source_id": "262305",
       "title": "Lexington, KY - September 2026",
@@ -970,6 +1380,38 @@
       "content_hash": "sha256:2e0d5afd0ad9ab67aad8e6317fc64edd5f00413526280e83c4442c17f920fcca",
       "first_seen_at": "2026-09-30T18:12:29.180Z",
       "last_seen_at": "2026-09-30T18:12:29.180Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "illinois-whiteside-county-262262",
+      "ij_source_id": "262262",
+      "title": "Whiteside County, Illinois - May 2025",
+      "location": {
+        "city": "Whiteside County",
+        "state": "illinois",
+        "state_name": "Illinois"
+      },
+      "date": {
+        "text": "September 2026",
+        "iso": "2026-09-25"
+      },
+      "classification": "stalking",
+      "classification_raw": "Stalking",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Whiteside County deputy Alexandria Deyo resigned after allegedly misusing the Flock system. According to a no-contact order filed by Deyo’s alleged victim, Deyo searched the victim’s license plates more than 100 times",
+      "source_url": "https://www.rockfordnewsfirst.com/2026/09/26/washington-post-reporter-uncovers-whiteside-county-deputys-flock-searches/",
+      "outcomes": [
+        "resigned"
+      ],
+      "outcome_matches": [
+        "resigned"
+      ],
+      "content_hash": "sha256:f56284f2e985d817786bb1e1befc8dc69a555885433186bee2e526b9d793781f",
+      "first_seen_at": "2026-09-28T19:54:32.240Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
       "status": "active",
       "verified": false
     },
@@ -1030,38 +1472,6 @@
       ],
       "outcome_matches": [],
       "content_hash": "sha256:91ef2d598221f8a7d5002985c17ba7f7d6149746a31d1daf9482982643430aa9",
-      "first_seen_at": "2026-09-28T19:54:32.240Z",
-      "last_seen_at": "2026-09-28T19:54:32.240Z",
-      "status": "active",
-      "verified": false
-    },
-    {
-      "id": "illinois-whiteside-county-262262",
-      "ij_source_id": "262262",
-      "title": "Whiteside County, Illinois - September 2026",
-      "location": {
-        "city": "Whiteside County",
-        "state": "illinois",
-        "state_name": "Illinois"
-      },
-      "date": {
-        "text": "September 2026",
-        "iso": "2026-09-25"
-      },
-      "classification": "non_law_enforcement_use",
-      "classification_raw": "Non Law-Enforcement Use",
-      "manufacturer": "flock",
-      "manufacturer_name": "Flock",
-      "is_flock": true,
-      "description": "An unnamed Whiteside County deputy was placed on leave after reporters contacted the sheriff’s office about suspicious searches of the same plates hundreds of times.",
-      "source_url": "https://www.rockfordnewsfirst.com/2026/09/26/washington-post-reporter-uncovers-whiteside-county-deputys-flock-searches/",
-      "outcomes": [
-        "administrative_leave"
-      ],
-      "outcome_matches": [
-        "placed on leave"
-      ],
-      "content_hash": "sha256:b8d88de3ede9f954bd88929496572a7e75cf9f11f771f69a8eddf219ec0e2e93",
       "first_seen_at": "2026-09-28T19:54:32.240Z",
       "last_seen_at": "2026-09-28T19:54:32.240Z",
       "status": "active",
@@ -1239,17 +1649,19 @@
       "manufacturer": "flock",
       "manufacturer_name": "Flock",
       "is_flock": true,
-      "description": "An unnamed Vero Beach police officer was put on leave after a news outlet contacted the department about alleged misuse of the Flock system.",
-      "source_url": "https://www.wpbf.com/article/florida-vero-beach-police-officer-flock-misuse-investigation/73781520",
+      "description": "Vero Beach police Chayse Allen Hatfield was put on leave and criminally charged after a news outlet contacted the department about alleged misuse of the Flock system. Hatfield had searched hundreds of times for license plates of people he had a “personal connection” to.",
+      "source_url": "https://www.tcpalm.com/story/news/crime/2026/12/07/flock-camera-florida-officer-arrests-fired-on-leave-vero-beach-officer-charged-usa-today-tcpalm/93134625007/?gnt-cfr=1&amp;gca-cat=p&amp;gca-uir=true&amp;gca-epti=z112813p001050l004350c001050e1119xxv112813d--43--b--43--&amp;gca-ft=60&amp;gca-ds=sophi",
       "outcomes": [
+        "charged",
         "administrative_leave"
       ],
       "outcome_matches": [
+        "charged",
         "put on leave"
       ],
-      "content_hash": "sha256:5c2988fb61ab176a0f26098a9fb0fb7034092e746e24221fcd0302d85c2248c0",
+      "content_hash": "sha256:b23e3453238a4843d47239576fef29dc6308918ad84d3df4704dfa87b6a170a9",
       "first_seen_at": "2026-09-20T16:37:55.837Z",
-      "last_seen_at": "2026-09-20T16:37:55.837Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
       "status": "active",
       "verified": false
     },
@@ -1296,22 +1708,22 @@
         "text": "September 2026",
         "iso": "2026-09-17"
       },
-      "classification": "non_law_enforcement_use",
-      "classification_raw": "Non Law-Enforcement Use",
+      "classification": "stalking",
+      "classification_raw": "Stalking",
       "manufacturer": "flock",
       "manufacturer_name": "Flock",
       "is_flock": true,
-      "description": "Goodyear officer Kristopher Jackson resigned in the midst of an investigation into alleged misuse of Flock cameras. He was subsequently found to have violated multiple departmental policies.",
-      "source_url": "https://arizonadailyindependent.com/2026/10/23/goodyear-police-investigation-finds-former-officer-violated-flock-camera-policies/",
+      "description": "Goodyear officer Kristopher Jackson resigned in the midst of an investigation into his alleged misuse of Flock cameras. Subsequent reporting showed he had searched the license plates of a female crime victim 36 times, and also looked up the plates of her ex-boyfriend.",
+      "source_url": "https://www.azfamily.com/2026/11/10/report-former-goodyear-officer-searched-plate-crime-victim-36-times/",
       "outcomes": [
         "resigned"
       ],
       "outcome_matches": [
         "resigned"
       ],
-      "content_hash": "sha256:7f1968ddd6200f7faee474c82de360541b0c3e4cb92212056d31af40aaf88224",
+      "content_hash": "sha256:19b7c4b02e3fda081cfa2211be577c61ca03699b1b79f5a8eb64113f45ba03ff",
       "first_seen_at": "2026-11-05T20:23:49.292Z",
-      "last_seen_at": "2026-11-05T20:23:49.292Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
       "status": "active",
       "verified": false
     },
@@ -1596,6 +2008,38 @@
       "content_hash": "sha256:d17f68fe6390c97c060b405ba0100514d4e2dbe051715fbeb28bb135ea382b47",
       "first_seen_at": "2026-09-09T16:56:57.867Z",
       "last_seen_at": "2026-09-09T16:56:57.867Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "massachusetts-taunton-264304",
+      "ij_source_id": "264304",
+      "title": "Taunton, MA - Sep. 2026",
+      "location": {
+        "city": "Taunton",
+        "state": "massachusetts",
+        "state_name": "Massachusetts"
+      },
+      "date": {
+        "text": "September 2026",
+        "iso": "2026-09-08"
+      },
+      "classification": "non_law_enforcement_use",
+      "classification_raw": "Non Law-Enforcement Use",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Taunton Officer Matthew Letourneau was fired for 218 “immoral and improper” Flock queries on the same individual.",
+      "source_url": "https://www.tauntongazette.com/story/news/crime/2026/12/03/taunton-flock-cameras-police-officer-matthew-letourneau-fired/93061272007/?gnt-cfr=1&amp;gca-cat=p&amp;gca-uir=false&amp;gca-epti=z11xx34p117150c117150e007820v11xx34&amp;gca-ft=61&amp;gca-ds=sophi&amp;link_source=ta_first_comment&amp;taid=6b11e6772aae0d0001c3d604&amp;utm_campaign=trueanthem&amp;utm_medium=social&amp;utm_source=facebook&amp;fbclid=IwY2xjawV_mZlleHRuA2FlbQIxMABwZG9mBWJyaWQRMXY0TXZLdnd5cldFVTB1ZjJzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfEx0hYk9BGb66B3JF22UKOTz8o2gUAte3kSunWjzkw4QEj5R2_4Lj9kDrcco_aem_4ao0zyMj-kJVU3a2z3TAlg",
+      "outcomes": [
+        "fired"
+      ],
+      "outcome_matches": [
+        "fired"
+      ],
+      "content_hash": "sha256:9d123cc5ebdedfec6ef69ad1b3f715a25b9c071f8923c5689bf2406776003243",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
       "status": "active",
       "verified": false
     },
@@ -3834,38 +4278,6 @@
       "verified": false
     },
     {
-      "id": "arizona-goodyear-260458",
-      "ij_source_id": "260458",
-      "title": "Goodyear, AZ - August 2026",
-      "location": {
-        "city": "Goodyear",
-        "state": "arizona",
-        "state_name": "Arizona"
-      },
-      "date": {
-        "text": "August 2026",
-        "iso": "2026-08-01"
-      },
-      "classification": "non_law_enforcement_use",
-      "classification_raw": "Non Law-Enforcement Use",
-      "manufacturer": "flock",
-      "manufacturer_name": "Flock",
-      "is_flock": true,
-      "description": "An unnamed Goodyear officer was placed on administrative leave after an audit flagged “concerning activity involving a potential department policy violation.”",
-      "source_url": "https://www.azfamily.com/2026/08/11/goodyear-police-officer-investigated-possible-flock-camera-misuse/",
-      "outcomes": [
-        "administrative_leave"
-      ],
-      "outcome_matches": [
-        "administrative leave"
-      ],
-      "content_hash": "sha256:840b6c3c09c084dc80f211b98963c6570e5cea5ad497b18952a97ccbc7023362",
-      "first_seen_at": "2026-09-05T16:38:34.372Z",
-      "last_seen_at": "2026-09-05T16:38:34.372Z",
-      "status": "active",
-      "verified": false
-    },
-    {
       "id": "indiana-indianapolis-260459",
       "ij_source_id": "260459",
       "title": "Indianapolis, IN - August 2026",
@@ -3880,9 +4292,9 @@
       },
       "classification": "stalking",
       "classification_raw": "Stalking",
-      "manufacturer": "unspecified",
-      "manufacturer_name": "Unspecified",
-      "is_flock": false,
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
       "description": "Officer Abigail Cramer resigned and is facing multiple criminal charges after allegedly using Flock cameras to track her wife’s ex-wife.",
       "source_url": "https://x.com/ashtonhackmantv/status/2103229996521206205",
       "outcomes": [
@@ -4087,6 +4499,38 @@
       "first_seen_at": "2026-09-28T19:54:32.240Z",
       "last_seen_at": "2026-09-28T19:54:32.240Z",
       "status": "active",
+      "verified": false
+    },
+    {
+      "id": "arizona-goodyear-260458",
+      "ij_source_id": "260458",
+      "title": "Goodyear, AZ - August 2026",
+      "location": {
+        "city": "Goodyear",
+        "state": "arizona",
+        "state_name": "Arizona"
+      },
+      "date": {
+        "text": "August 2026",
+        "iso": "2026-08-01"
+      },
+      "classification": "non_law_enforcement_use",
+      "classification_raw": "Non Law-Enforcement Use",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "An unnamed Goodyear officer was placed on administrative leave after an audit flagged “concerning activity involving a potential department policy violation.”",
+      "source_url": "https://www.azfamily.com/2026/08/11/goodyear-police-officer-investigated-possible-flock-camera-misuse/",
+      "outcomes": [
+        "administrative_leave"
+      ],
+      "outcome_matches": [
+        "administrative leave"
+      ],
+      "content_hash": "sha256:840b6c3c09c084dc80f211b98963c6570e5cea5ad497b18952a97ccbc7023362",
+      "first_seen_at": "2026-09-05T16:38:34.372Z",
+      "last_seen_at": "2026-09-05T16:38:34.372Z",
+      "status": "removed_from_source",
       "verified": false
     },
     {
@@ -5464,6 +5908,38 @@
       "verified": false
     },
     {
+      "id": "florida-st-petersburg-263889",
+      "ij_source_id": "263889",
+      "title": "St. Petersburg, FL - June 2026",
+      "location": {
+        "city": "St. Petersburg",
+        "state": "florida",
+        "state_name": "Florida"
+      },
+      "date": {
+        "text": "June 2026",
+        "iso": "2026-06-01"
+      },
+      "classification": "stalking",
+      "classification_raw": "Stalking",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Officer Jonathan Reisz resigned after using Flock cameras and other police databases to monitor a woman he had been seeing. The Pinellas-Pasco State Attorney’s Office did not file criminal charges.",
+      "source_url": "https://www.tampabay.com/news/crime/2026/11/19/st-petersburg-police-flock-misuse-pinellas-jonathan-reisz/",
+      "outcomes": [
+        "resigned"
+      ],
+      "outcome_matches": [
+        "resigned"
+      ],
+      "content_hash": "sha256:727ffa41645443e70825c697af2654bdbf0530f7195fb0104e396c66e124dc2f",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
       "id": "arkansas-little-rock-262601",
       "ij_source_id": "262601",
       "title": "Little Rock, AR - May 2026",
@@ -5492,6 +5968,100 @@
       "content_hash": "sha256:e5f54e02d32d0170da01d47b6e4ea40a88a67b73b423858e4b0c9920c311721a",
       "first_seen_at": "2026-10-09T18:35:13.479Z",
       "last_seen_at": "2026-10-17T16:01:59.891Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "massachusetts-springfield-264394",
+      "ij_source_id": "264394",
+      "title": "Springfield, MA - May 2026",
+      "location": {
+        "city": "Springfield",
+        "state": "massachusetts",
+        "state_name": "Massachusetts"
+      },
+      "date": {
+        "text": "May 2026",
+        "iso": "2026-05-01"
+      },
+      "classification": "non_law_enforcement_use",
+      "classification_raw": "Non Law-Enforcement Use",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "An unnamed civilian employee of the Springfield police department was fired for unspecified misuse of the Flock system.",
+      "source_url": "https://www.wamc.org/news/2026-12-07/springfield-pd-analyst-terminated-over-alleged-misuse-of-license-plate-reader-tech",
+      "outcomes": [
+        "fired"
+      ],
+      "outcome_matches": [
+        "fired"
+      ],
+      "content_hash": "sha256:a716b75cc5bd7328f2fdc5d9be479906c70044a26756b7edb81ea041ef76a9f4",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "kansas-shawnee-county-264312",
+      "ij_source_id": "264312",
+      "title": "Shawnee County, KS - May 2026",
+      "location": {
+        "city": "Shawnee County",
+        "state": "kansas",
+        "state_name": "Kansas"
+      },
+      "date": {
+        "text": "May 2026",
+        "iso": "2026-05-01"
+      },
+      "classification": "stalking",
+      "classification_raw": "Stalking",
+      "manufacturer": "rekor",
+      "manufacturer_name": "Rekor",
+      "is_flock": false,
+      "description": "Shawnee County deputy Dustin Zahn’s law enforcement certification was revoked after using Rekor LPR cameras to stalk his estranged wife.",
+      "source_url": "https://www.kansas.com/news/state/article318391850.html",
+      "outcomes": [
+        "no_action_reported"
+      ],
+      "outcome_matches": [],
+      "content_hash": "sha256:ccd2b27747922cac9ea56c134379935e28f595657d78ff56d5685407f812b9cb",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "arkansas-little-rock-264211",
+      "ij_source_id": "264211",
+      "title": "Little Rock, AR - May 2026",
+      "location": {
+        "city": "Little Rock",
+        "state": "arkansas",
+        "state_name": "Arkansas"
+      },
+      "date": {
+        "text": "May 2026",
+        "iso": "2026-05-01"
+      },
+      "classification": "stalking",
+      "classification_raw": "Stalking",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Little Rock officer Jadan Mobley-Duckworth was arrested for stalking after allegedly using the Flock system to look up a former high school classmate.",
+      "source_url": "https://www.nwaonline.com/news/2026/nov/24/little-rock-officer-arrested-on-stalking-charge/",
+      "outcomes": [
+        "arrested"
+      ],
+      "outcome_matches": [
+        "arrested"
+      ],
+      "content_hash": "sha256:5866a79a8285487677a89bed95587da980a9b8ca7db998aa2146c9450c39d6be",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
       "status": "active",
       "verified": false
     },
@@ -5702,9 +6272,9 @@
       },
       "classification": "stalking",
       "classification_raw": "Stalking",
-      "manufacturer": "unspecified",
-      "manufacturer_name": "Unspecified",
-      "is_flock": false,
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
       "description": "Officer Renee Downer was arrested and relieved of duty after allegedly using law enforcement databases, including a license plate reader system, to monitor the location of an ex-romantic partner.",
       "source_url": "https://archive.is/ZaXHI",
       "outcomes": [
@@ -5754,34 +6324,34 @@
       "verified": false
     },
     {
-      "id": "south-carolina-mauldin-260522",
-      "ij_source_id": "260522",
-      "title": "Mauldin, SC - March 2026",
+      "id": "illinois-rockford-264301",
+      "ij_source_id": "264301",
+      "title": "Rockford, Illinois - April 2026",
       "location": {
-        "city": "Mauldin",
-        "state": "south-carolina",
-        "state_name": "South Carolina"
+        "city": "Rockford",
+        "state": "illinois",
+        "state_name": "Illinois"
       },
       "date": {
-        "text": "March 2026",
-        "iso": "2026-03-01"
+        "text": "April 2026",
+        "iso": "2026-04-01"
       },
       "classification": "stalking",
       "classification_raw": "Stalking",
       "manufacturer": "flock",
       "manufacturer_name": "Flock",
       "is_flock": true,
-      "description": "Officer Ellie Hammond was fired after using Flock cameras to track a former romantic partner 166 times.",
-      "source_url": "https://www.postandcourier.com/greenville/news/mauldin-police-officer-fired-flock-cameras/article_a112b3cc-9896-4d86-a912-8cafe344f460.html",
+      "description": "Officer Karly Bergstom was charged with stalking and other crimes after allegedly using the Flock system to search for her ex dozens of times.",
+      "source_url": "https://www.rockfordnewsfirst.com/2026/12/03/rockford-police-officer-accused-misusing-flock-systems-allegedly-searched-ex-51-times/?_ga=2.114435076.2067142990.1796388612-935117847.1796388612",
       "outcomes": [
-        "fired"
+        "charged"
       ],
       "outcome_matches": [
-        "fired"
+        "charged"
       ],
-      "content_hash": "sha256:c4c82fcde57487bc2356ef093baabc4f1e3cbc42e37f93e268de580f11470dbb",
-      "first_seen_at": "2026-09-05T16:38:34.372Z",
-      "last_seen_at": "2026-09-05T16:38:34.372Z",
+      "content_hash": "sha256:c599b2045a3ab3495f89b94dc4a8d290dd7199dce1f0f26c6f11edf1ec34cb13",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
       "status": "active",
       "verified": false
     },
@@ -5816,6 +6386,38 @@
       "verified": false
     },
     {
+      "id": "south-carolina-mauldin-260522",
+      "ij_source_id": "260522",
+      "title": "Mauldin, SC - March 2026",
+      "location": {
+        "city": "Mauldin",
+        "state": "south-carolina",
+        "state_name": "South Carolina"
+      },
+      "date": {
+        "text": "March 2026",
+        "iso": "2026-03-01"
+      },
+      "classification": "stalking",
+      "classification_raw": "Stalking",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Officer Ellie Hammond was fired after using Flock cameras to track a former romantic partner 166 times.",
+      "source_url": "https://www.postandcourier.com/greenville/news/mauldin-police-officer-fired-flock-cameras/article_a112b3cc-9896-4d86-a912-8cafe344f460.html",
+      "outcomes": [
+        "fired"
+      ],
+      "outcome_matches": [
+        "fired"
+      ],
+      "content_hash": "sha256:c4c82fcde57487bc2356ef093baabc4f1e3cbc42e37f93e268de580f11470dbb",
+      "first_seen_at": "2026-09-05T16:38:34.372Z",
+      "last_seen_at": "2026-09-05T16:38:34.372Z",
+      "status": "active",
+      "verified": false
+    },
+    {
       "id": "indiana-kokomo-262628",
       "ij_source_id": "262628",
       "title": "Kokomo, IN - February 2026",
@@ -5844,6 +6446,40 @@
       "content_hash": "sha256:efc555b613c55abdaa18a765d9aa618827e1417dc57f3edd864e9bc0ce7d45d1",
       "first_seen_at": "2026-10-09T18:35:13.479Z",
       "last_seen_at": "2026-10-09T18:35:13.479Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "florida-pinellas-county-263540",
+      "ij_source_id": "263540",
+      "title": "Pinellas County, FL - Feb. 2026",
+      "location": {
+        "city": "Pinellas County",
+        "state": "florida",
+        "state_name": "Florida"
+      },
+      "date": {
+        "text": "February 2026",
+        "iso": "2026-02-14"
+      },
+      "classification": "stalking",
+      "classification_raw": "Stalking",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Pinellas County deputy Ronald Scott resigned and was arrested for allegedly using Flock and other databases to monitor his estranged wife, her boyfriend and other family members more than 100 times starting on Valentine’s Day 2026.",
+      "source_url": "https://www.pinellassheriff.gov/Contents/ContentItems/4z3fj8y1pc58bz4w5aqacnn9wa",
+      "outcomes": [
+        "resigned",
+        "arrested"
+      ],
+      "outcome_matches": [
+        "resigned",
+        "arrested"
+      ],
+      "content_hash": "sha256:25e57a7fb8202dc4d591d44e4021b7a2f66241f063efea95737257793b4c7519",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
       "status": "active",
       "verified": false
     },
@@ -5938,6 +6574,36 @@
       "content_hash": "sha256:9c6803bd415934c5b59f261ab6f0a02c67396a451a70d3c5f4f3430d929c3c57",
       "first_seen_at": "2026-09-05T16:38:34.372Z",
       "last_seen_at": "2026-09-05T16:38:34.372Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "illinois-saline-county-264204",
+      "ij_source_id": "264204",
+      "title": "Saline County, IL - January 2026",
+      "location": {
+        "city": "Saline County",
+        "state": "illinois",
+        "state_name": "Illinois"
+      },
+      "date": {
+        "text": "January 2026",
+        "iso": "2026-01-08"
+      },
+      "classification": "stalking",
+      "classification_raw": "Stalking",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Former Saline County sheriff’s deputy Trevor Jolly is facing 44 criminal charges after allegedly misusing the Flock system 11 times beginning in January 2026. Jolly was allegedly searching for a woman who worked at the school where he was employed as a school resource officer.",
+      "source_url": "https://capitolnewsillinois.com/news/saline-county-sheriffs-office-suspends-use-of-flock-system-after-deputy-charged-with-alleged-misuse/",
+      "outcomes": [
+        "no_action_reported"
+      ],
+      "outcome_matches": [],
+      "content_hash": "sha256:2068359bdfb3790856c95745d475ea55bd6afb56b19cec94f58ff27066c74019",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
       "status": "active",
       "verified": false
     },
@@ -6378,6 +7044,70 @@
       "verified": false
     },
     {
+      "id": "ohio-montgomery-county-264308",
+      "ij_source_id": "264308",
+      "title": "Montgomery County, OH - November 2025",
+      "location": {
+        "city": "Montgomery County",
+        "state": "ohio",
+        "state_name": "Ohio"
+      },
+      "date": {
+        "text": "November 2025",
+        "iso": "2025-11-01"
+      },
+      "classification": "non_law_enforcement_use",
+      "classification_raw": "Non Law-Enforcement Use",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Montgomery County detective Bryan Statzer admitted to continuing to use the Flock system for unspecified purposes after he retired in November 2025.",
+      "source_url": "https://www.whio.com/news/local/sheriffs-office-says-former-2-current-employees-misused-flock-cameras-over-1k-times/LNK6OJER6JBIXIOLEQ75S2FVQI/",
+      "outcomes": [
+        "retired"
+      ],
+      "outcome_matches": [
+        "retired"
+      ],
+      "content_hash": "sha256:eab12fdabc7d76e05e06c2f670be1029a947ffe68f415c9e20c00270aaa78a3c",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "utah-tooele-county-263572",
+      "ij_source_id": "263572",
+      "title": "Tooele County, UT - November 2025",
+      "location": {
+        "city": "Tooele County",
+        "state": "utah",
+        "state_name": "Utah"
+      },
+      "date": {
+        "text": "November 2025",
+        "iso": "2025-11-01"
+      },
+      "classification": "stalking",
+      "classification_raw": "Stalking",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Tooele County deputy Jose Baires’ certification was suspended after searching Flock for the estranged husband of a woman he was seeing. He told a reporter he no longer works in law enforcement.",
+      "source_url": "https://www.ksl.com/article/51644872/license-plate-reader-misuse-uncovered-by-ksl-raises-questions-about-oversight-in-utah",
+      "outcomes": [
+        "suspended"
+      ],
+      "outcome_matches": [
+        "suspended"
+      ],
+      "content_hash": "sha256:3057d78bc7a2cb3ae02259db6f946efdda8661e8ac21ea4ddaa6aac9f2e99fd9",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
       "id": "georgia-dunwoody-259823",
       "ij_source_id": "259823",
       "title": "Dunwoody, GA - October 2025",
@@ -6766,6 +7496,70 @@
       "content_hash": "sha256:e493ff4f946e9598e37a5986c5427cee6e43f040dd4a3e9b182e61c92e1928f4",
       "first_seen_at": "2026-09-05T16:38:34.372Z",
       "last_seen_at": "2026-09-05T16:38:34.372Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "indiana-putnam-county-264188",
+      "ij_source_id": "264188",
+      "title": "Putnam County, IN - August 2025",
+      "location": {
+        "city": "Putnam County",
+        "state": "indiana",
+        "state_name": "Indiana"
+      },
+      "date": {
+        "text": "August 2025",
+        "iso": "2025-08-10"
+      },
+      "classification": "stalking",
+      "classification_raw": "Stalking",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Indiana state trooper Hunter McCord was arrested after allegedly using Flock to monitor her ex-husband after he filed for a divorce.",
+      "source_url": "https://fox59.com/news/indiana-state-trooper-arrested-and-accused-of-misusing-license-plate-reader-technology/",
+      "outcomes": [
+        "arrested"
+      ],
+      "outcome_matches": [
+        "arrested"
+      ],
+      "content_hash": "sha256:6e5063dfb89f37a957c64712111c75539b12fb45d5a000071b19ac7b33f66981",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "arizona-chandler-264336",
+      "ij_source_id": "264336",
+      "title": "Chandler, AZ - Aug. 2025",
+      "location": {
+        "city": "Chandler",
+        "state": "arizona",
+        "state_name": "Arizona"
+      },
+      "date": {
+        "text": "August 2025",
+        "iso": "2025-08-01"
+      },
+      "classification": "error",
+      "classification_raw": "Error",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "An innocent Chandler couple received a $250,000 settlement after being arrested and held at gunpoint by police who had received a Flock alert for a vehicle belonging to a man who was in prison in a different state.",
+      "source_url": "https://www.12news.com/article/news/crime/chandler-approves-500000-settlement-after-police-mistake-coolidge-man-for-wanted-suspect/75-f5691e92-68f1-4363-8647-1b471fe04020",
+      "outcomes": [
+        "arrested"
+      ],
+      "outcome_matches": [
+        "arrested"
+      ],
+      "content_hash": "sha256:a4705114487e434178d63c61e4f1a871a195df68222dfaeadd3c18ace8c73451",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
       "status": "active",
       "verified": false
     },
@@ -7198,9 +7992,9 @@
       },
       "classification": "stalking",
       "classification_raw": "Stalking",
-      "manufacturer": "unspecified",
-      "manufacturer_name": "Unspecified",
-      "is_flock": false,
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
       "description": "Former Sheriff’s Deputy Tyler Bryan was charged with stalking and official misconduct after allegedly using the department’s ALPR system to monitor the locations of an ex-girlfriend and her new partner. The misconduct came to light after the victims filed for an order of protection against Bryan.",
       "source_url": "https://www.wifr.com/2026/05/08/former-winnebago-co-deputy-cherry-valley-officer-accused-stalking/",
       "outcomes": [
@@ -7282,38 +8076,6 @@
       "verified": false
     },
     {
-      "id": "georgia-thomaston-263182",
-      "ij_source_id": "263182",
-      "title": "Thomaston, GA - 2025",
-      "location": {
-        "city": "Thomaston",
-        "state": "georgia",
-        "state_name": "Georgia"
-      },
-      "date": {
-        "text": "June 2025",
-        "iso": "2025-06-01"
-      },
-      "classification": "non_law_enforcement_use",
-      "classification_raw": "Non Law-Enforcement Use",
-      "manufacturer": "flock",
-      "manufacturer_name": "Flock",
-      "is_flock": true,
-      "description": "An unnamed Thomaston police officer was fired after using the Flock system hundreds of times to look up individuals they knew. The improper use came to light after a reporter discovered unusual patterns in the department’s search data.",
-      "source_url": "https://www.upsonbeacon.com/news/tpd-officer-fired-for-misuse-of-flock-system/article_b1eff9a7-2be8-4ae5-b7b0-5a088a72c7d1.html",
-      "outcomes": [
-        "fired"
-      ],
-      "outcome_matches": [
-        "fired"
-      ],
-      "content_hash": "sha256:d84f56cf4bed5bceec254b3f5469bb2f6bd189ccf34e3f69060dd32bb7f0bd97",
-      "first_seen_at": "2026-11-05T20:23:49.292Z",
-      "last_seen_at": "2026-11-05T20:23:49.292Z",
-      "status": "active",
-      "verified": false
-    },
-    {
       "id": "missouri-greene-county-262977",
       "ij_source_id": "262977",
       "title": "Greene County, MO - July 2025",
@@ -7344,6 +8106,38 @@
       "content_hash": "sha256:9969ea7b7c93272e9d1b4c3a08dd6ab43b572fa7969bc9a9d3b25c83c459bc5e",
       "first_seen_at": "2026-10-22T17:54:29.317Z",
       "last_seen_at": "2026-10-22T17:54:29.317Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "georgia-thomaston-263182",
+      "ij_source_id": "263182",
+      "title": "Thomaston, GA - 2025",
+      "location": {
+        "city": "Thomaston",
+        "state": "georgia",
+        "state_name": "Georgia"
+      },
+      "date": {
+        "text": "June 2025",
+        "iso": "2025-06-01"
+      },
+      "classification": "non_law_enforcement_use",
+      "classification_raw": "Non Law-Enforcement Use",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "An unnamed Thomaston police officer was fired after using the Flock system hundreds of times to look up individuals they knew. The improper use came to light after a reporter discovered unusual patterns in the department’s search data.",
+      "source_url": "https://www.upsonbeacon.com/news/tpd-officer-fired-for-misuse-of-flock-system/article_b1eff9a7-2be8-4ae5-b7b0-5a088a72c7d1.html",
+      "outcomes": [
+        "fired"
+      ],
+      "outcome_matches": [
+        "fired"
+      ],
+      "content_hash": "sha256:d84f56cf4bed5bceec254b3f5469bb2f6bd189ccf34e3f69060dd32bb7f0bd97",
+      "first_seen_at": "2026-11-05T20:23:49.292Z",
+      "last_seen_at": "2026-11-05T20:23:49.292Z",
       "status": "active",
       "verified": false
     },
@@ -8070,6 +8864,38 @@
       "verified": false
     },
     {
+      "id": "washington-sunnyside-263785",
+      "ij_source_id": "263785",
+      "title": "Sunnyside, WA - November 2024",
+      "location": {
+        "city": "Sunnyside",
+        "state": "washington",
+        "state_name": "Washington"
+      },
+      "date": {
+        "text": "November 2024",
+        "iso": "2024-11-21"
+      },
+      "classification": "stalking",
+      "classification_raw": "Stalking",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Officer Christian Tovar was charged with multiple crimes for allegedly using Flock to stalk and harass a female acquaintance he knew from Instagram.",
+      "source_url": "https://www.nbcrightnow.com/news/sunnyside-officer-no-longer-with-department-amid-flock-camera-stalking-case/article_3efb8ecd-50ba-4e49-b97c-38e8ada70d3c.html",
+      "outcomes": [
+        "charged"
+      ],
+      "outcome_matches": [
+        "charged"
+      ],
+      "content_hash": "sha256:a1b74af7c5cf419309304d799560c0b7f42d675be8d6e9d2cbe177ddfad91505",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
+      "status": "active",
+      "verified": false
+    },
+    {
       "id": "kentucky-louisville-261367",
       "ij_source_id": "261367",
       "title": "Louisville, KY - November 2024",
@@ -8246,9 +9072,9 @@
       },
       "classification": "stalking",
       "classification_raw": "Stalking",
-      "manufacturer": "unspecified",
-      "manufacturer_name": "Unspecified",
-      "is_flock": false,
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
       "description": "Deputy Thadius Gordon was relieved of duty after allegedly using an ALPR database to track his ex-wife’s location more than 100 times.",
       "source_url": "https://www.actionnews5.com/2024/08/10/affidavit-deputy-used-scso-database-track-ex-wifes-location-without-her-knowledge/",
       "outcomes": [
@@ -8862,6 +9688,38 @@
       "content_hash": "sha256:85ef16134c4b133d04c0d22580f765a58f3d20c007544c71d2c7a8a66ff3b700",
       "first_seen_at": "2026-09-05T16:38:34.372Z",
       "last_seen_at": "2026-09-08T16:54:17.014Z",
+      "status": "active",
+      "verified": false
+    },
+    {
+      "id": "illinois-winnebago-county-264302",
+      "ij_source_id": "264302",
+      "title": "Winnebago County, IL - March 2024",
+      "location": {
+        "city": "Winnebago County",
+        "state": "illinois",
+        "state_name": "Illinois"
+      },
+      "date": {
+        "text": "April 2024",
+        "iso": "2024-04-01"
+      },
+      "classification": "stalking",
+      "classification_raw": "Stalking",
+      "manufacturer": "flock",
+      "manufacturer_name": "Flock",
+      "is_flock": true,
+      "description": "Winnebago County sheriff’s deputy Andrew Shaner was charged with official misconduct and other crimes after allegedly using the Flock system to search for his ex’s license plate more than 400 times. The victim discovered the misconduct after looking up their license plate on HaveIBeenFlocked.com.",
+      "source_url": "https://www.rockfordnewsfirst.com/2026/12/03/winnebago-co-deputy-allegedly-searched-exs-vehicle-454-times-through-flock/?_ga=2.235996034.2067142990.1796388612-935117847.1796388612",
+      "outcomes": [
+        "charged"
+      ],
+      "outcome_matches": [
+        "charged"
+      ],
+      "content_hash": "sha256:7d865ddf69ea2e400b2d65f96aac8a18cf685388925c2d78e3836c5a21c38077",
+      "first_seen_at": "2026-12-10T03:49:44.620Z",
+      "last_seen_at": "2026-12-10T03:49:44.620Z",
       "status": "active",
       "verified": false
     },
